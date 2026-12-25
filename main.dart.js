@@ -51297,7 +51297,7 @@ case 3:o=b
 if(o==null||o===m||p.c==null){s=1
 break}p.db=!0
 n=p.c.ab(t.J).f
-n.acw(A.b5M(A.b([A.ft(B.all,null,null,new A.aKg(p,n),null,null),A.my(B.alV,A.bqJ(),null)],t.p),null,null,B.amk,null,null,null,!1,null,B.QH,null,null,52,null,B.z3,null,null,null))
+n.acw(A.b5M(A.b([A.ft(B.all,null,null,new A.aKg(p,n),null,null),A.my(B.alW,A.bqJ(),null)],t.p),null,null,B.amk,null,null,null,!1,null,B.QH,null,null,52,null,B.z3,null,null,null))
 case 1:return A.v(q,r)}})
 return A.w($async$DU,r)},
 yd(){var s=0,r=A.x(t.H),q,p=this,o,n,m
@@ -51716,7 +51716,7 @@ if(q==null)q=s.k2
 p=o.c
 p.toString
 p=A.t(p).ok.f
-m=A.b([new A.az(B.KJ,A.a7("Menu",n,n,n,n,p==null?n:p.aG1(B.b7,-0.5),n,n,n),n),m.$3(B.Qb,"Importer des donn\xe9es",o.gaq4()),m.$3(B.rI,"T\xe9l\xe9charger un mod\xe8le",o.gaso()),m.$3(B.rN,"Exporter les donn\xe9es (.json)",new A.aJw(o)),m.$3(B.PZ,"G\xe9rer les sites & runs",o.gaqh()),m.$3(B.Qp,"Th\xe8me (clair / sombre)",new A.aJx(o)),m.$3(B.Qk,"Couleur de l'appli",new A.aJy(o)),m.$3(B.Qm,"Rechercher des mises \xe0 jour",o.gaoP()),m.$3(B.rC,"Signaler un probl\xe8me",new A.aJz()),m.$3(B.PW,"\xc0 propos",o.gawj()),B.ol],t.p)
+m=A.b([new A.az(B.KJ,A.a7("Menu",n,n,n,n,p==null?n:p.aG1(B.b7,-0.5),n,n,n),n),m.$3(B.Qb,"Importer des donn\xe9es",o.gaq4()),m.$3(B.rI,"T\xe9l\xe9charger un mod\xe8le",o.gaso()),m.$3(B.rN,"Exporter les donn\xe9es (.json)",new A.aJw(o)),m.$3(B.PZ,"G\xe9rer les sites de vol",o.gaqh()),m.$3(B.Qp,"Th\xe8me (clair / sombre)",new A.aJx(o)),m.$3(B.Qk,"Couleur de l'appli",new A.aJy(o)),m.$3(B.Qm,"Rechercher des mises \xe0 jour",o.gaoP()),m.$3(B.rC,"Signaler un probl\xe8me",new A.aJz()),m.$3(B.PW,"\xc0 propos",o.gawj()),B.ol],t.p)
 if(r!=null){p=s.rx
 m.push(new A.az(B.KH,A.a7("Version "+r,n,n,n,n,A.ct(n,n,p==null?s.k3:p,n,n,n,n,n,n,n,n,12,n,n,n,n,n,!0,n,n,n,n,n,n,n,n),n,n,n),n))}return new A.TQ(q,A.ic(!0,A.bz(m,B.ah,B.m,B.o),B.S,!0),n)},
 awk(){var s=this.c
@@ -52180,7 +52180,7 @@ $0(){return A.bl(this.a,!1).ce("file")},
 $S:0}
 A.aK8.prototype={
 $1(a){var s=null
-return A.ic(!0,new A.az(B.r_,A.bz(A.b([B.aan,A.eC(!1,s,s,s,!0,s,s,s,!0,s,B.QC,s,s,s,s,new A.aK6(a),!1,s,s,s,s,B.alp,s,B.ali,s,s),A.eC(!1,s,s,s,!0,s,s,s,!0,s,B.QK,s,s,s,s,new A.aK7(a),!1,s,s,s,s,B.amj,s,B.alR,s,s)],t.p),B.ah,B.m,B.a8),s),B.S,!0)},
+return A.ic(!0,new A.az(B.r_,A.bz(A.b([B.aan,A.eC(!1,s,s,s,!0,s,s,s,!0,s,B.QC,s,s,s,s,new A.aK6(a),!1,s,s,s,s,B.alp,s,B.ali,s,s),A.eC(!1,s,s,s,!0,s,s,s,!0,s,B.QK,s,s,s,s,new A.aK7(a),!1,s,s,s,s,B.amj,s,B.alS,s,s)],t.p),B.ah,B.m,B.a8),s),B.S,!0)},
 $S:80}
 A.aK6.prototype={
 $0(){return A.bl(this.a,!1).ce(B.abY)},
@@ -52250,7 +52250,7 @@ m=l.eF(0.16)
 r=A.cL(B.Qi,l,o,o,o)
 q=n.rx
 p=t.p
-return A.jh(new A.az(B.Kl,A.bz(A.b([A.cl(A.b([r,B.dk,A.dl(A.bz(A.b([B.am2,B.ff,A.a7("Nouvelle adresse : "+s+", avec un nouveau look, la carte des sites FFVL et des sites \xe0 l'\xe9tranger. Tes vols ne suivent pas tout seuls :\n1. Exporte tes vols (fichier .json).\n2. Ouvre la nouvelle adresse et installe l'appli sur l'\xe9cran d'accueil.\n3. Menu \u2192 Importer des donn\xe9es \u2192 Depuis un fichier \u2192 ce fichier.\nEnsuite, tu pourras supprimer cette ancienne ic\xf4ne.",o,o,o,o,A.ct(o,o,q==null?n.k3:q,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],p),B.aF,B.m,B.o),1)],p),B.aF,B.m,B.o,0,o),B.DC,A.Fl(B.QB,B.alQ,this.c,o),B.hP,A.b_C(B.R_,B.alo,this.d)],p),B.ah,B.m,B.o),o),o,m,0,o)}}
+return A.jh(new A.az(B.Kl,A.bz(A.b([A.cl(A.b([r,B.dk,A.dl(A.bz(A.b([B.am2,B.ff,A.a7("Nouvelle adresse : "+s+", avec un nouveau look, la carte des sites FFVL et des sites \xe0 l'\xe9tranger. Tes vols ne suivent pas tout seuls :\n1. Exporte tes vols (fichier .json).\n2. Ouvre la nouvelle adresse et installe l'appli sur l'\xe9cran d'accueil.\n3. Menu \u2192 Importer des donn\xe9es \u2192 Depuis un fichier \u2192 ce fichier.\nEnsuite, tu pourras supprimer cette ancienne ic\xf4ne.",o,o,o,o,A.ct(o,o,q==null?n.k3:q,o,o,o,o,o,o,o,o,o,o,o,o,o,o,!0,o,o,o,o,o,o,o,o),o,o,o)],p),B.aF,B.m,B.o),1)],p),B.aF,B.m,B.o,0,o),B.DC,A.Fl(B.QB,B.alR,this.c,o),B.hP,A.b_C(B.R_,B.alo,this.d)],p),B.ah,B.m,B.o),o),o,m,0,o)}}
 A.a4s.prototype={
 aB1(a,b){var s,r,q,p,o,n,m,l,k,j,i=null
 for(s=this.d,r=s.length,q=t.w,p=0,o=0;n=s.length,o<n;s.length===r||(0,A.z)(s),++o){m=s[o]
@@ -52967,18 +52967,18 @@ B.b.M(a4,A.b([new A.nZ(1,52,i,b),A.eC(!1,B.KR,!0,b,!0,b,b,b,!0,b,h,20,b,b,b,new 
 G(a){var s,r,q,p,o,n,m=this,l=null,k=A.t(a).ax,j=m.e,i=B.c.aS(j.a.a).toLowerCase(),h=i.length===0,g=m.r
 if(!h){s=A.Z(g).h("ax<1>")
 g=A.R(new A.ax(g,new A.aNu(m,i),s),s.h("o.E"))}s=t.p
-r=A.l9(A.b([A.X8(l,l,new A.aNv(m),l,"Plus",t.H)],s),l,l,l,l,B.alW,l)
+r=A.l9(A.b([A.X8(l,l,new A.aNv(m),l,"Plus",t.H)],s),l,l,l,l,B.alQ,l)
 if(m.y)j=B.dB
-else{j=A.we(l,B.aI,!1,l,!0,B.E,l,A.Db(),j,l,l,l,l,l,2,A.ju(l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,"Rechercher un site ou un run",l,l,l,l,l,l,l,l,l,!0,!0,!1,l,B.mK,l,l,l,l,l,l,new A.k7(j,l),l,l,l,l,l),B.R,!0,l,!0,l,!1,l,B.bB,l,l,l,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,B.cr,l,l,l,l,l,l,l,l,l,l,l,l,!0,B.as,l,B.ea,l,l,l,l)
+else{j=A.we(l,B.aI,!1,l,!0,B.E,l,A.Db(),j,l,l,l,l,l,2,A.ju(l,l,l,l,l,l,l,l,!0,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,"Rechercher un site",l,l,l,l,l,l,l,l,l,!0,!0,!1,l,B.mK,l,l,l,l,l,l,new A.k7(j,l),l,l,l,l,l),B.R,!0,l,!0,l,!1,l,B.bB,l,l,l,l,l,l,l,l,1,l,l,!1,"\u2022",l,l,l,l,l,!1,l,l,!1,l,!0,l,B.cr,l,l,l,l,l,l,l,l,l,l,l,l,!0,B.as,l,B.ea,l,l,l,l)
 q=m.z
 q=q.b.length!==0&&q.c.length!==0
 p=m.r.length
-q=q?""+p+" sites \xb7 partag\xe9s avec tous les utilisateurs, sauf les sites priv\xe9s \ud83d\udd12":""+p+" sites \xb7 les runs (lignes de speedflying) sont sous leur site"
+q=q?""+p+" sites \xb7 partag\xe9s avec tous les utilisateurs, sauf les sites priv\xe9s \ud83d\udd12":""+p+" sites de vol"
 p=A.t(a).ok.Q
 if(p==null)p=l
 else{o=k.rx
 p=p.bQ(o==null?k.k3:o)}s=A.b([new A.az(B.qT,j,l),new A.az(B.KF,A.a7(q,l,l,l,l,p,l,l,l),l)],s)
-if(g.length===0)s.push(new A.az(B.lW,A.a7(h?"Aucun site.\nAjoute-en un avec +.":"Aucun site ni run trouv\xe9.",l,l,l,l,l,B.be,l,l),l))
+if(g.length===0)s.push(new A.az(B.lW,A.a7(h?"Aucun site.\nAjoute-en un avec +.":"Aucun site trouv\xe9.",l,l,l,l,l,B.be,l,l),l))
 for(j=g.length,n=0;n<g.length;g.length===j||(0,A.z)(g),++n)s.push(m.aAi(g[n]))
 j=A.mL(s,B.JZ,l,B.Z,!1)}if(m.y)h=l
 else{h=$.cj
@@ -53187,7 +53187,7 @@ A.aN5.prototype={
 $2(a,b){var s=null,r=this.a,q=this.c,p=new A.aN6(r,q,a),o=t.p,n=A.b([A.we(s,B.aI,!0,s,!0,B.E,s,A.Db(),q,s,s,s,s,s,2,A.ju(s,s,s,s,s,s,s,s,!0,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,s,"Nom du site",!0,!0,!1,s,s,s,s,s,s,s,s,new A.k7(q,s),s,s,s,s,s),B.R,!0,s,!0,s,!1,s,B.bB,s,s,s,s,s,s,s,s,1,s,s,!1,"\u2022",s,new A.aN0(b),s,new A.aN1(p),s,!1,s,s,!1,s,!0,s,B.cr,s,s,s,s,s,s,s,s,s,s,s,s,!0,B.as,s,B.oq,s,s,s,s)],o),m=this.b
 if(A.b_z(q.a.a,m.r))n.push(new A.Hk(q.a.a,m.r,r.a,new A.aN2(r,b),new A.aN3(m,a),s))
 r=A.Ar(A.bz(n,B.ah,B.m,B.a8),s,B.R,s,s,B.Z)
-return A.tC(A.b([A.ft(B.ed,s,s,new A.aN4(a),s,s),A.my(B.alT,p,s)],o),r,B.alJ)},
+return A.tC(A.b([A.ft(B.ed,s,s,new A.aN4(a),s,s),A.my(B.alU,p,s)],o),r,B.alJ)},
 $S:169}
 A.aN6.prototype={
 $0(){var s,r=B.c.aS(this.b.a.a)
@@ -53503,7 +53503,7 @@ if(k.f.length===0){r=k.c
 r.toString
 r=A.t(r).ax
 q=r.rx
-m.push(A.fI(A.jh(new A.az(B.cr,A.a7("Aucun site de vol avec des coordonn\xe9es GPS.\nAjoute-les depuis Sites & runs.",j,j,j,j,A.ct(j,j,q==null?r.k3:q,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),B.be,j,j),j),j,j,j,j),j,j))}return A.hE(B.bi,m,B.E,B.b9)},
+m.push(A.fI(A.jh(new A.az(B.cr,A.a7("Aucun site de vol avec des coordonn\xe9es GPS.\nAjoute-les depuis Sites de vol.",j,j,j,j,A.ct(j,j,q==null?r.k3:q,j,j,j,j,j,j,j,j,j,j,j,j,j,j,!0,j,j,j,j,j,j,j,j),B.be,j,j),j),j,j,j,j),j,j))}return A.hE(B.bi,m,B.E,B.b9)},
 G(a){var s,r,q,p=this,o=null
 if(p.d){s=p.f.length
 r=s>1
@@ -53827,7 +53827,7 @@ s=A.ej(n,B.IG,B.p,n,n,new A.de($.cj,n,n,B.ph,n,n,B.aw),n,n,n,new A.a3(24,s.r.b+3
 r=t.p
 q=A.b([l.$3(B.Qr,"Note tes vols","Site, voile, dur\xe9e, commentaire : en quelques secondes apr\xe8s chaque vol."),l.$3(B.PX,"Revis tes saisons","Calendrier, carte des sites et statistiques par voile."),l.$3(B.Q1,"Tes vols restent sur ton t\xe9l\xe9phone","Ils ne sont jamais envoy\xe9s en ligne. Pense \xe0 les exporter r\xe9guli\xe8rement (menu \u22ef \u2192 Exporter) : supprimer l'appli efface ses donn\xe9es.")],r)
 p=$.pT()
-if(p.b.length!==0&&p.c.length!==0)q.push(l.$3(B.mI,"Les sites de vol sont partag\xe9s","Les sites que tu cr\xe9es (nom, d\xe9co, atterro) rejoignent ceux des autres utilisateurs, sauf si tu les gardes priv\xe9s. Tu retrouves les leurs dans \xab Sites & runs \xbb."))
+if(p.b.length!==0&&p.c.length!==0)q.push(l.$3(B.mI,"Les sites de vol sont partag\xe9s","Les sites que tu cr\xe9es (nom, d\xe9co, atterro) rejoignent ceux des autres utilisateurs, sauf si tu les gardes priv\xe9s. Tu retrouves les leurs dans \xab Sites de vol \xbb."))
 l=v.G
 if(!l.window.matchMedia("(display-mode: standalone)").matches){l=l.window.navigator.standalone
 l=J.e(l==null?n:A.aWO(l),!0)}else l=!0
@@ -112934,11 +112934,11 @@ B.QX=new A.c9(B.eK,44,B.j,null,null,null)
 B.aJ=new A.dc(null,12,null,null)
 B.b7=new A.iH(800)
 B.ahP=new A.F(!0,B.j,null,null,null,null,30,B.b7,null,-0.5,null,null,1.1,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.alS=new A.b3("Bienvenue dans\nCarnet de vol",null,B.ahP,null,null,null,null,null,null,null,null)
+B.alT=new A.b3("Bienvenue dans\nCarnet de vol",null,B.ahP,null,null,null,null,null,null,null,null)
 B.hQ=new A.dc(null,8,null,null)
 B.ak4=new A.F(!0,B.j,null,null,null,null,16,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.amh=new A.b3("Ton carnet de vols en parapente et en speedflying.",null,B.ak4,null,null,null,null,null,null,null,null)
-B.Tj=s([B.QX,B.aJ,B.alS,B.hQ,B.amh],t.p)
+B.Tj=s([B.QX,B.aJ,B.alT,B.hQ,B.amh],t.p)
 B.IG=new A.Et(B.Z,B.m,B.o,B.aF,null,B.bM,null,0,B.Tj,null)
 B.iD=new A.k9(0,"cut")
 B.iE=new A.k9(1,"copy")
@@ -113572,7 +113572,7 @@ B.a6k=s([B.abS,B.acc,B.acg,B.abH,B.abX,B.ac1,B.acn],t.Wy)
 B.t7=new A.uQ("Conditions d'utilisation",B.a6k)
 B.RV=new A.uP(B.t7,null)
 B.abJ=new A.W("Tes vols restent sur ton t\xe9l\xe9phone","Tes vols, commentaires et r\xe9glages sont enregistr\xe9s uniquement dans le stockage local du navigateur de ton t\xe9l\xe9phone. Ils n'en sortent que si tu les exportes ou les partages toi-m\xeame. Pas de compte, pas de mesure d'audience, pas de publicit\xe9, pas de cookie de suivi.")
-B.abM=new A.W("Sites partag\xe9s","Pour partager les sites de vol entre utilisateurs, l'application envoie le nom, les runs et les coordonn\xe9es du d\xe9co et de l'atterro des sites que tu cr\xe9es, sauf ceux que tu gardes priv\xe9s. Ils sont stock\xe9s chez Supabase avec un identifiant al\xe9atoire propre \xe0 ton t\xe9l\xe9phone, qui permet seulement de savoir qui peut modifier un site. Cet identifiant n'est li\xe9 ni \xe0 ton nom, ni \xe0 ton email, ni \xe0 tes vols. Pour retirer un site partag\xe9, garde-le priv\xe9 ou supprime-le dans \xab Sites & runs \xbb.")
+B.abM=new A.W("Sites partag\xe9s","Pour partager les sites de vol entre utilisateurs, l'application envoie le nom, les runs et les coordonn\xe9es du d\xe9co et de l'atterro des sites que tu cr\xe9es, sauf ceux que tu gardes priv\xe9s. Ils sont stock\xe9s chez Supabase avec un identifiant al\xe9atoire propre \xe0 ton t\xe9l\xe9phone, qui permet seulement de savoir qui peut modifier un site. Cet identifiant n'est li\xe9 ni \xe0 ton nom, ni \xe0 ton email, ni \xe0 tes vols. Pour retirer un site partag\xe9, garde-le priv\xe9 ou supprime-le dans \xab Sites de vol \xbb.")
 B.abL=new A.W("Services tiers","L'application est h\xe9berg\xe9e par Firebase Hosting (Google), les sites partag\xe9s par Supabase, et les cartes sont charg\xe9es depuis OpenStreetMap, OpenTopoMap et Esri. Comme pour tout site web, ces services re\xe7oivent l'adresse IP de ton appareil. Leurs propres politiques de confidentialit\xe9 s'appliquent.")
 B.abU=new A.W("Tes droits","Supprimer l'application efface toutes les donn\xe9es de ton t\xe9l\xe9phone. Pour faire supprimer un site partag\xe9 ou pour toute question : hugomeunier98@gmail.com")
 B.a0N=s([B.abJ,B.abM,B.abL,B.abU],t.Wy)
@@ -113598,8 +113598,8 @@ B.tb=new A.uX(3,"center")
 B.S2=new A.uX(4,"bottom")
 B.Q2=new A.aQ(58578,"MaterialIcons",!0)
 B.QT=new A.c9(B.Q2,null,null,null,null,null)
-B.alU=new A.b3("Ajouter les sites pr\xe9r\xe9gl\xe9s",null,null,null,null,null,null,null,null,null,null)
-B.S3=new A.qV(B.QT,B.alU,null,null,null,null,null,null,null,B.S,!0,null,null,!1,null,null,!1,null,null,null,null,null,null,null,!0,null,null)
+B.alV=new A.b3("Ajouter les sites pr\xe9r\xe9gl\xe9s",null,null,null,null,null,null,null,null,null,null)
+B.S3=new A.qV(B.QT,B.alV,null,null,null,null,null,null,null,B.S,!0,null,null,!1,null,null,!1,null,null,null,null,null,null,null,!0,null,null)
 B.QJ=new A.c9(B.rH,null,null,null,null,null)
 B.alk=new A.b3("D\xe9tecter les doublons",null,null,null,null,null,null,null,null,null,null)
 B.S4=new A.qV(B.QJ,B.alk,null,null,null,null,null,null,null,B.S,!0,null,null,!1,null,null,!1,null,null,null,null,null,null,null,!0,null,null)
@@ -116549,7 +116549,7 @@ B.ali=new A.b3("Mod\xe8le tableur (.csv)",null,null,null,null,null,null,null,nul
 B.ak2=new A.F(!0,null,null,null,null,null,16,B.b_,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.alj=new A.b3("Commencer",null,B.ak2,null,null,null,null,null,null,null,null)
 B.all=new A.b3("Plus tard",null,null,null,null,null,null,null,null,null,null)
-B.alm=new A.b3("20 sites avec d\xe9co et atterro, surtout en Haute-Savoie, Savoie et Is\xe8re. Modifiables ensuite dans \xab Sites & runs \xbb.",null,null,null,null,null,null,null,null,null,null)
+B.alm=new A.b3("20 sites avec d\xe9co et atterro, surtout en Haute-Savoie, Savoie et Is\xe8re. Modifiables ensuite dans \xab Sites de vol \xbb.",null,null,null,null,null,null,null,null,null,null)
 B.Eb=new A.b3("Enregistrer",null,null,null,null,null,null,null,null,null,null)
 B.alo=new A.b3("2. Ouvrir la nouvelle adresse",null,null,null,null,null,null,null,null,null,null)
 B.alp=new A.b3("S'ouvre dans Excel, Numbers ou Google Sheets",null,null,null,null,null,null,null,null,null,null)
@@ -116577,11 +116577,11 @@ B.alJ=new A.b3("Nouveau site",null,null,null,null,null,null,null,null,null,null)
 B.alL=new A.b3('Ou colle une position au format "lat, lon" (ex: depuis Google Maps ou Apple Plans).',null,null,null,null,null,null,null,null,null,null)
 B.alO=new A.b3("Nouveau vol",null,B.hX,null,null,null,null,null,null,null,null)
 B.alP=new A.b3("Sauvegarde .json, tableau Excel (.xlsx) ou .csv",null,null,null,null,null,null,null,null,null,null)
-B.alQ=new A.b3("1. Exporter mes vols",null,null,null,null,null,null,null,null,null,null)
-B.alR=new A.b3("Mod\xe8le JSON",null,null,null,null,null,null,null,null,null,null)
-B.alT=new A.b3("Cr\xe9er",null,null,null,null,null,null,null,null,null,null)
-B.alV=new A.b3("Mettre \xe0 jour",null,null,null,null,null,null,null,null,null,null)
-B.alW=new A.b3("Sites & runs",null,null,null,null,null,null,null,null,null,null)
+B.alQ=new A.b3("Sites de vol",null,null,null,null,null,null,null,null,null,null)
+B.alR=new A.b3("1. Exporter mes vols",null,null,null,null,null,null,null,null,null,null)
+B.alS=new A.b3("Mod\xe8le JSON",null,null,null,null,null,null,null,null,null,null)
+B.alU=new A.b3("Cr\xe9er",null,null,null,null,null,null,null,null,null,null)
+B.alW=new A.b3("Mettre \xe0 jour",null,null,null,null,null,null,null,null,null,null)
 B.alX=new A.b3("Renommer",null,null,null,null,null,null,null,null,null,null)
 B.alY=new A.b3("Tout effacer",null,null,null,null,null,null,null,null,null,null)
 B.am_=new A.b3("D\xe9collage",null,null,null,null,null,null,null,null,null,null)
